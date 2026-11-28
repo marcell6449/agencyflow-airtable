@@ -26,6 +26,34 @@ This project is a portfolio piece. It shows how to set up a relational Airtable 
 - **Time-entry form:** hours must be greater than zero, and every entry must link to a task.
 - **Automation:** flags a project when its logged hours exceed its budgeted hours.
 
+## Repository contents
+
+| Path | What it is |
+| --- | --- |
+| `schema/schema.json` | Field list, types, links, rollups, and formulas for each table (source of truth) |
+| `docs/schema.md` | Generated from the schema above |
+| `data/*.csv` | Sample data: 5 clients, 10 projects, 30 tasks, 4 team members, 100 time entries |
+| `src/` | Calculations, views, validation, budget rule, and the CSV loader |
+| `scripts/` | Schema validation, sample-data generator, link and rollup checks, schema export |
+| `automations/` | Airtable Scripting block for the budget alert |
+| `tests/` | Automated tests for all of the above |
+
+## Running the code
+
+Requires Node.js 18 or later. No dependencies to install.
+
+```sh
+npm test                 # run all tests
+npm run validate         # check schema/schema.json
+npm run generate:data    # regenerate data/*.csv (fixed seed)
+npm run check:links      # check the links between the CSV tables
+npm run check:rollups    # compare rollup columns in an Airtable export
+npm run docs:schema      # regenerate docs/schema.md
+```
+
+The Airtable base itself is not stored as code. The schema and sample data
+describe it, and the screenshots will show the views once they are built.
+
 ## Documentation
 
 Working notes and the development plan live in [`docs/`](docs/README.md).

@@ -8,6 +8,10 @@
   },
   "scripts": {
     "test": "node --test",
-    "validate": "node scripts/validate-schema.js"
+    "validate": "node scripts/validate-schema.js",
+    "generate:data": "node scripts/generate-sample-data.js",
+    "check:links": "node scripts/check-links.js",
+    "check:rollups": "node scripts/verify-rollups.js",
+    "docs:schema": "node scripts/export-schema.js"
   }
 }
