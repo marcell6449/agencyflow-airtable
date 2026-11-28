@@ -1,0 +1,4 @@
+id,Project Name,Client,Status,Budget Hours,Billable Rate,Start Date,End Date,Tasks,Time Entries,Total Hours,Billable Hours,Remaining Hours,Over Budget
+P1,Website redesign,C1,In progress,40,85,2026-01-15,2026-03-31,T1,E1,,,,
+P2,Email campaign,C1,Not started,20,85,2026-04-01,,T2,,,,,
+P3,Store launch,C2,In progress,60,70,2026-02-05,,T3,,,,,
