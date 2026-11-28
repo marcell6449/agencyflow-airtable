@@ -29,7 +29,8 @@
         { "name": "Total Hours", "type": "rollup", "link": "Time Entries", "field": "Hours", "aggregate": "sum" },
         { "name": "Billable Hours", "type": "rollup", "link": "Time Entries", "field": "Billable Hours", "aggregate": "sum" },
         { "name": "Remaining Hours", "type": "formula", "expression": "{Budget Hours} - {Total Hours}" },
-        { "name": "Over Budget", "type": "formula", "expression": "{Total Hours} > {Budget Hours}" }
+        { "name": "Over Budget", "type": "formula", "expression": "{Total Hours} > {Budget Hours}" },
+        { "name": "Budget Alert", "type": "checkbox", "note": "Written by automations/flag-over-budget.js on a schedule, so it also turns off when an entry is removed." }
       ]
     },
     "Tasks": {
