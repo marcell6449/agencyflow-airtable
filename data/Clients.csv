@@ -1,0 +1,6 @@
+id,Client Name,Industry,Contact Email,Status,Start Date,Projects
+C01,Atlas Health Clinic,Healthcare,contact@atlashealthclinic.example.com,Active,2025-09-01,P01;P02
+C02,Brightline Retail Co,Retail,contact@brightlineretailco.example.com,Active,2025-09-20,P03;P04
+C03,Bluepeak Schools,Education,contact@bluepeakschools.example.com,Active,2025-10-09,P05;P06
+C04,Harbor Community Trust,Non-profit,contact@harborcommunitytrust.example.com,Active,2025-10-28,P07;P08
+C05,Summit Tech Labs,Technology,contact@summittechlabs.example.com,Active,2025-11-16,P09;P10

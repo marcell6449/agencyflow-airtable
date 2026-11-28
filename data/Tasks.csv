@@ -1,0 +1,31 @@
+id,Task Name,Project,Status,Time Entries
+T01,Discovery (Website redesign),P01,Done,E001;E049;E056
+T02,Wireframes (Website redesign),P01,In progress,E002;E061;E075;E098
+T03,Copy draft (Website redesign),P01,To do,E003
+T04,Design v1 (Brand refresh),P02,Done,E004
+T05,Revisions (Brand refresh),P02,In progress,E005;E041;E051;E085;E088;E093
+T06,QA (Brand refresh),P02,To do,E006;E034
+T07,Client review (Email campaign Q1),P03,Done,E007;E033;E038
+T08,Launch (Email campaign Q1),P03,In progress,E008;E037;E064;E079
+T09,Discovery (Email campaign Q1),P03,To do,E009;E077
+T10,Wireframes (Social media plan),P04,Done,E010;E036;E039;E054
+T11,Copy draft (Social media plan),P04,In progress,E011;E082
+T12,Design v1 (Social media plan),P04,To do,E012;E040;E043;E058
+T13,Revisions (Product launch video),P05,Done,E013;E035;E057;E069;E074
+T14,QA (Product launch video),P05,In progress,E014;E042;E047;E096
+T15,Client review (Product launch video),P05,To do,E015;E071;E073;E100
+T16,Launch (Store locator),P06,Done,E016;E045;E053;E055;E080
+T17,Discovery (Store locator),P06,In progress,E017;E066;E087
+T18,Wireframes (Store locator),P06,To do,E018;E065;E090
+T19,Copy draft (Annual report design),P07,Done,E019;E031;E046;E048;E094
+T20,Design v1 (Annual report design),P07,In progress,E020;E092;E099
+T21,Revisions (Annual report design),P07,To do,E021;E081
+T22,QA (Pricing page test),P08,Done,E022;E032;E052;E072
+T23,Client review (Pricing page test),P08,In progress,E023;E091
+T24,Launch (Pricing page test),P08,To do,E024;E084;E086
+T25,Discovery (Donor newsletter),P09,Done,E025;E060;E063;E076;E095
+T26,Wireframes (Donor newsletter),P09,In progress,E026;E044;E068;E083;E097
+T27,Copy draft (Donor newsletter),P09,To do,E027;E050;E070
+T28,Design v1 (Onboarding emails),P10,Done,E028;E078;E089
+T29,Revisions (Onboarding emails),P10,In progress,E029;E059
+T30,QA (Onboarding emails),P10,To do,E030;E062;E067
