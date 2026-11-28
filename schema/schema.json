@@ -1,0 +1,67 @@
+{
+  "base": "AgencyFlow Airtable",
+  "status": "planned",
+  "note": "Proposed design. Field names, types, and options are proposals until the user approves them (see docs/decision-log.md).",
+  "tables": {
+    "Clients": {
+      "primary": "Client Name",
+      "fields": [
+        { "name": "Client Name", "type": "text", "required": true },
+        { "name": "Industry", "type": "singleSelect", "options": ["Technology", "Retail", "Healthcare", "Education", "Non-profit", "Other"] },
+        { "name": "Contact Email", "type": "email" },
+        { "name": "Status", "type": "singleSelect", "options": ["Active", "Paused", "Churned"] },
+        { "name": "Start Date", "type": "date" },
+        { "name": "Projects", "type": "link", "to": "Projects", "inverse": "Client" }
+      ]
+    },
+    "Projects": {
+      "primary": "Project Name",
+      "fields": [
+        { "name": "Project Name", "type": "text", "required": true },
+        { "name": "Client", "type": "link", "to": "Clients", "inverse": "Projects", "required": true },
+        { "name": "Status", "type": "singleSelect", "options": ["Not started", "In progress", "On hold", "Completed"] },
+        { "name": "Budget Hours", "type": "number", "min": 0 },
+        { "name": "Billable Rate", "type": "currency" },
+        { "name": "Start Date", "type": "date" },
+        { "name": "End Date", "type": "date" },
+        { "name": "Tasks", "type": "link", "to": "Tasks", "inverse": "Project" },
+        { "name": "Time Entries", "type": "link", "to": "Time Entries", "inverse": "Project" },
+        { "name": "Total Hours", "type": "rollup", "link": "Time Entries", "field": "Hours", "aggregate": "sum" },
+        { "name": "Billable Hours", "type": "rollup", "link": "Time Entries", "field": "Billable Hours", "aggregate": "sum" },
+        { "name": "Remaining Hours", "type": "formula", "expression": "{Budget Hours} - {Total Hours}" },
+        { "name": "Over Budget", "type": "formula", "expression": "{Total Hours} > {Budget Hours}" }
+      ]
+    },
+    "Tasks": {
+      "primary": "Task Name",
+      "fields": [
+        { "name": "Task Name", "type": "text", "required": true },
+        { "name": "Project", "type": "link", "to": "Projects", "inverse": "Tasks", "required": true },
+        { "name": "Status", "type": "singleSelect", "options": ["To do", "In progress", "Done"] },
+        { "name": "Time Entries", "type": "link", "to": "Time Entries", "inverse": "Task" }
+      ]
+    },
+    "Team Members": {
+      "primary": "Name",
+      "fields": [
+        { "name": "Name", "type": "text", "required": true },
+        { "name": "Role", "type": "singleSelect", "options": ["Account Manager", "Strategist", "Designer", "Developer", "Copywriter"] },
+        { "name": "Email", "type": "email" },
+        { "name": "Time Entries", "type": "link", "to": "Time Entries", "inverse": "Team Member" }
+      ]
+    },
+    "Time Entries": {
+      "primary": "Description",
+      "fields": [
+        { "name": "Description", "type": "text", "required": true },
+        { "name": "Task", "type": "link", "to": "Tasks", "inverse": "Time Entries", "required": true },
+        { "name": "Project", "type": "link", "to": "Projects", "inverse": "Time Entries", "required": true },
+        { "name": "Team Member", "type": "link", "to": "Team Members", "inverse": "Time Entries", "required": true },
+        { "name": "Date", "type": "date", "required": true },
+        { "name": "Hours", "type": "number", "required": true, "min": 0, "exclusiveMin": true },
+        { "name": "Billable", "type": "checkbox" },
+        { "name": "Billable Hours", "type": "formula", "expression": "IF({Billable}, {Hours}, 0)" }
+      ]
+    }
+  }
+}

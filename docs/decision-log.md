@@ -11,6 +11,8 @@
 
 ## Open decisions
 
-- Final table field list.
+- Final table field list. Proposal in `schema/schema.json` (Phase 1), pending user review.
+- Time Entries stores both a Task link and a Project link, so project rollups can run directly over entries. `scripts/` checks that both point to the same project. Alternative: roll up through tasks, which Airtable does not support in one step.
+- Billable-rate model: proposed as one rate per project (`Billable Rate` field). Not yet approved.
 - Billable-rate model.
 - Fiverr package values (3 tables, 2 revisions) to be reviewed before publishing.

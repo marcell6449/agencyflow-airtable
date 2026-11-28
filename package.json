@@ -1,0 +1,13 @@
+{
+  "name": "agencyflow-airtable",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Airtable base for a marketing agency: clients, projects, tasks, team members, and billable time entries. Status: planned.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test",
+    "validate": "node scripts/validate-schema.js"
+  }
+}
